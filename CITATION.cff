@@ -1,20 +1,32 @@
 cff-version: 1.2.0
-title: 'Nonprofit governance Package for R'
-abstract: "The <code>governance</code> R package generates nonprofit governance scores from policies and practices that are self-reported on the IRS Form 990 (obtained via the 990 efile dataset) in order to measure levels of governance sophistication across nonprofits for benchmarking purposes."
+message: "If you use this package, please cite it as below."
+title: "governance: Governance Scores for Nonprofits"
+abstract: >-
+  The governance R package scores nonprofit governance from the policies and
+  practices that organizations self-report on IRS Form 990 (from the 990 efile
+  data). It codes 16 recommended practices from Parts IV, VI and XII and scores
+  them with an item response model fit to all 501(c)(3) full Form 990 filers for
+  tax year 2023. The governance index is reported on a scale with mean 100 and
+  standard deviation 15 among 2023 filers, and adding a practice never lowers a
+  score, so scores from any year can be benchmarked on a common scale.
 authors:
-- affiliation: Penn State University
-  family-names: Beck
-  given-names: Olivia
-- affiliation: Arizona State University
-  family-names: Lecy
-  given-names: Jesse
-  orcid: https://orcid.org/0000-0003-4974-0782
-date-released: '2024-03-05'
+  - family-names: Beck
+    given-names: Olivia
+    affiliation: Penn State University
+  - family-names: Lecy
+    given-names: Jesse
+    affiliation: Arizona State University
+    orcid: "https://orcid.org/0000-0003-4974-0782"
+version: 0.2.0
+date-released: "2026-11-25"
 doi: 10.5281/zenodo.10781066
-license:
-- cc-by-4.0
-repository-code: https://github.com/Nonprofit-Open-Data-Collective/governance
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Nonprofit-Open-Data-Collective/governance"
+url: "https://nonprofit-open-data-collective.github.io/governance/"
 type: software
-version: v1.0.0-beta
-
-
+keywords:
+  - nonprofit
+  - governance
+  - Form 990
+  - item response theory
+  - R

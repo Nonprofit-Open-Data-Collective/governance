@@ -5,7 +5,7 @@ Authors@R: c(
     person("Olivia", "Beck", , "obeck@urban.org", role = c("aut", "cre")),
     person("Jesse", "Lecy", , "jlecy@urban.org", role = c("aut")),
     person("Urban Institute National Center for Charitable Statistics", role = c("fnd")))
-Description: Calculates a nonprofit governance index from IRS Form 990 efile data using a bifactor item response model anchored to the 2023 filing population.
+Description: Calculates a nonprofit governance index from IRS Form 990 efile data using a graded response model anchored to the 2023 filing population, reported on a scale with mean 100 and standard deviation 15.
 License: GPL (>= 3)
 URL: https://github.com/Nonprofit-Open-Data-Collective/governance, https://nonprofit-open-data-collective.github.io/governance/
 BugReports: https://nonprofit-open-data-collective.github.io/governance/issues

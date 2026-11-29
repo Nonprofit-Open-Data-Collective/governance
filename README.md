@@ -79,4 +79,4 @@ practices) to about 128 (all 16), and adding a practice never lowers a score. Th
 
 ## Citing the package
 
-- Beck, O., & Lecy, J. (2024). Nonprofit governance Package for R. *Zenodo*. https://doi.org/10.5281/zenodo.10781066
+- Beck, O., & Lecy, J. (2026). *governance: Governance Scores for Nonprofits* (R package version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.10781066
