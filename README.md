@@ -1,4 +1,4 @@
-# governance [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10781067.svg)](https://doi.org/10.5281/zenodo.10781067)
+# governance [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24677561.svg)](https://doi.org/10.5281/zenodo.24677561)
 
 R package for creating a nonprofit governance index score from IRS Form 990
 efile data. It normalizes the governance and management fields of the 990 into a
@@ -79,4 +79,4 @@ practices) to about 128 (all 16), and adding a practice never lowers a score. Th
 
 ## Citing the package
 
-- Beck, O., & Lecy, J. (2026). *governance: Governance Scores for Nonprofits* (R package version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.10781066
+- Beck, O., & Lecy, J. (2026). Nonprofit *governance* Package for R (Version v0.2.0). Zenodo. https://doi.org/10.5281/zenodo.24677561
